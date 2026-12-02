@@ -28,4 +28,4 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jatink-4/jatink-4/pacman-output/puzzle-bobble-contribution-graph-dark.svg?game=puzzle-bobble">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jatink-4/jatink-4/pacman-output/puzzle-bobble-contribution-graph.svg?game=puzzle-bobble">
-  <img alt="Pac-Man contribution graph" src="https://raw.githubusercontent
+  <img alt="Pac-Man contribution graph" src="https://raw.githubusercontent/jatink-4/jatink-4/pacman-output/puzzle-bobble-contribution-graph.svg?game=puzzle-bobble" width="100%"> </picture>
