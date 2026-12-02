@@ -36,6 +36,7 @@
 
 ###
 
+<<<<<<< HEAD
 <picture data-importer="pacman">
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jatink-4/jatink-4/pacman-output/puzzle-bobble-contribution-graph-dark.svg?game=puzzle-bobble">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jatink-4/jatink-4/pacman-output/puzzle-bobble-contribution-graph.svg?game=puzzle-bobble">
@@ -43,3 +44,10 @@
 </picture>
 
 ###
+=======
+<br clear="both">
+
+<img data-importer="snake" src="https://raw.githubusercontent.com/jatink-4/jatink-4/snake-output/snake.svg" alt="Snake animation" />
+
+###
+>>>>>>> c9ed98830dd92504809d941bb0d2f03f51810de2
